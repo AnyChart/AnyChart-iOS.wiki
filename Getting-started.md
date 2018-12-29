@@ -2,9 +2,9 @@ Create a new project and choose "Single View App".
 <table>
     <tr>
         <td>
-            <h3 align="center">Create new project</h3>
+            <h3 align="center">Signel View App</h3>
             <hr>          
-            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_1.png" alt="Create new project">
+            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_1.png" alt="Signel View App">
         </td>
     </tr>
 </table>
@@ -22,13 +22,13 @@ Fill product name, organization name, and organization indentifier.
 
 When you click Next, you'll be prompted for a location to save it. Also, you could enable "Create a Git repository".
 
-Select your application's Xcode project, then your application target, then select "Build Phases". Open "Link Binary With Libraries" and click the “+” icon.
+Select your application's Xcode project, then your application target, then select "Build Phases". Open "Link Binary With Libraries" and click the "+" icon.
 <table>
     <tr>
         <td>
-            <h3 align="center">Create new project</h3>
+            <h3 align="center">Build Phases</h3>
             <hr>          
-            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_3.png" alt="Create new project">
+            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_3.png" alt="Build Phases">
         </td>
     </tr>
 </table>
@@ -37,9 +37,9 @@ Click the button "Add Other..." and select "AnyChart-iOS.xcodeproj".
 <table>
     <tr>
         <td>
-            <h3 align="center">Create new project</h3>
+            <h3 align="center">Add framework</h3>
             <hr>          
-            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_4.png" alt="Create new project">
+            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_4.png" alt="Add framework">
         </td>
     </tr>
 </table>
@@ -47,20 +47,20 @@ Click the button "Add Other..." and select "AnyChart-iOS.xcodeproj".
 <table>
     <tr>
         <td>
-            <h3 align="center">Create new project</h3>
+            <h3 align="center">Open AnyChart-iOS</h3>
             <hr>          
-            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_5.png" alt="Create new project">
+            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_5.png" alt="Open AnyChart-iOS">
         </td>
     </tr>
 </table>
 
-After that click the “+” icon again and now you could add "AnyChart_iOS.framework".
+After that click the "+" icon again and now you could add "AnyChart_iOS.framework".
 <table>
     <tr>
         <td>
-            <h3 align="center">Create new project</h3>
+            <h3 align="center">Add framework again</h3>
             <hr>          
-            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_6.png" alt="Create new project">
+            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_6.png" alt="Add framework again">
         </td>
     </tr>
 </table>
@@ -69,25 +69,25 @@ Go to the "Main.storyboard" and set "AnyChartView" in custom class for your View
 <table>
     <tr>
         <td>
-            <h3 align="center">Create new project</h3>
+            <h3 align="center">Storyboard</h3>
             <hr>          
-            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_7.png" alt="Create new project">
+            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_7.png" alt="Storyboard">
         </td>
     </tr>
 </table>
 
-Now click on the "Assistant editor" (two intesected circles at the top) and connect your AnyChartView to the ViewController. To do that, press and hold down the CTRL key while you drag your AnyChartView to the ViewController. Name it as "anyChartView".
+Now click on the "Assistant editor" (two intersected circles at the top) and connect your AnyChartView to the ViewController. To do that, press and hold down the CTRL key while you drag your AnyChartView to the ViewController. Name it as "anyChartView".
 <table>
     <tr>
         <td>
-            <h3 align="center">Create new project</h3>
+            <h3 align="center">Assistant editor</h3>
             <hr>          
-            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_8.png" alt="Create new project">
+            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_8.png" alt="Assistant editor">
         </td>
     </tr>
 </table>
 
-Go to the ViewController and make sure you have import "AnyChart_iOS" at the top of your ViewController. Add code in the "viewDidLoad" method. For example, if you want to create simple pie chart:
+Go to the ViewController and make sure you have import "AnyChart_iOS" at the top of your ViewController. Add code in the "viewDidLoad" method. For example, if you want to create a simple pie chart:
 ```swift
 let chart = AnyChart.pie()
 
@@ -107,9 +107,9 @@ anyChartView.setChart(chart: chart)
 <table>
     <tr>
         <td>
-            <h3 align="center">Create new project</h3>
+            <h3 align="center">Pie Chart</h3>
             <hr>          
-            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_9.png" alt="Create new project">
+            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_9.png" alt="Pie Chart">
         </td>
     </tr>
 </table>
@@ -118,9 +118,9 @@ Run your project.
 <table>
     <tr>
         <td>
-            <h3 align="center">Create new project</h3>
+            <h3 align="center">Running project</h3>
             <hr>          
-            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_10.png" alt="Create new project">
+            <img src="https://github.com/AnyChart/AnyChart-iOS/blob/master/img/create_project_10.png" alt="Running project">
         </td>
     </tr>
 </table>
