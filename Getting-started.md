@@ -37,13 +37,13 @@ Fill product name, organization name, and organization identifier.
 
 When you click Next, you'll be prompted for a location to save it. Also, you could enable "Create a Git repository".
 
-Close all Xcode project. Go to the project location in the terminal. Create POD file in your project by executing the command:
+Close all Xcode projects. Go to the project location in the terminal. Create a POD file in your project by executing the command:
 
 ```
 pod init
 ```
 
-Now open the `Podfile` in the project folder and type in `pod 'AnyChartiOS', '~> 1.0.3'` in target section just like it shown at the screenshot below to include the AnyChartiOS framework version 1.0.3. For using the latest version you can paste the name of the POD without specifying a certain version `pod 'AnyChartiOS'`.
+Open the `Podfile` in the project folder and type in `pod 'AnyChartiOS', '~> 1.0.3'` in target section just like it is shown at the screenshot below to include the AnyChartiOS framework version 1.0.3. For using the latest version you can paste the name of the POD without specifying a certain version `pod 'AnyChartiOS'`.
 <table>
     <tr>
         <td>
